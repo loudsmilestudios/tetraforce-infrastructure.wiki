@@ -2,8 +2,8 @@ For both proposals, a docker image would need to be build for the dedicated serv
 
 **Select Proposal:**
 
-[<button>AWS</button>](AWS-Proposal.md)
+[<button>AWS</button>](AWS-Proposal)
 
-[<button>K8s</button>](K8s-Proposal.md)
+[<button>K8s</button>](K8s-Proposal)
 
-[<button>Manual</button>](Manual-Docker.md)
+[<button>Manual</button>](Manual-Docker)
