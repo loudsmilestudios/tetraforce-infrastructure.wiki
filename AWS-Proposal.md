@@ -69,3 +69,7 @@ For save file transfers, the client can be setup to upload server files to an AP
 - ### Server Owner Transfer
 
     Setup an endpoint to transfer ownership of a server from one player to another. This can especially be useful if server timeout is implemented.
+
+- ### Run Kubernetes on AWS
+
+    The same infrastructure here could be used, but ECS can be swapped out with a Kubernetes cluster. AWS even has a service to manage the master node and even other nodes, but at a small scale it's not very cost effective. At a larger scale however, the pricing can become a decimal.
