@@ -1,9 +1,5 @@
-For both proposals, a docker image would need to be build for the dedicated server and pushed to a Docker repository.
+Adocker image will need to be built for the dedicated server and pushed to a Docker repository.
 
-**Select Proposal:**
+**Select Page:**
 
-[<button>AWS</button>](AWS-Proposal)
-
-[<button>K8s</button>](K8s-Proposal)
-
-[<button>Manual</button>](Manual-Docker)
+[<button>Intial Proposal</button>](AWS-Proposal)
