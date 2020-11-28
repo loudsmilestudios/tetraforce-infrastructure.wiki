@@ -2,7 +2,7 @@
 
 Production Endpoint: `api.tetraforce.io`
 
-## /create_server
+## POST /create_server
 
 ### Parameters
 
@@ -19,7 +19,7 @@ The lobby name to give any newly created server.
 }
 ```
 
-## /get_servers
+## GET /get_servers
 
 ### Parameters
 
@@ -43,7 +43,7 @@ The lobby name of the server to get lobby information from.
 }
 ```
 
-## /stop_server
+## POST /stop_server
 
 ### Parameters
 
