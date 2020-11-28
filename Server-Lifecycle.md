@@ -1,5 +1,3 @@
-# Server Lifecycle
-
 [Server Requested] -> [Lambda requests ECS container] -> [DynamoDB table updated] -> [Client connects] -> [Game Loop] -> [Server Exit] -> [DynamoDB Cleanup]
 
 1. Client requests server via API `POST /create_server`
