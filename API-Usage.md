@@ -2,32 +2,36 @@
 
 Production Endpoint: `api.tetraforce.io`
 
-## POST /create_server
+---
 
-### Parameters
+## Server API
 
-#### server
+### POST /create_server
+
+#### Parameters
+
+##### server
 
 The lobby name to give any newly created server.
 
-### Example Response
+#### Example Response
 
-```json
+```yaml
 {
     "message": "LOBBY_NAME",
     "success": true
 }
 ```
 
-## GET /get_servers
+### GET /get_servers
 
-### Parameters
+#### Parameters
 
-#### server
+##### server
 
 The lobby name of the server to get lobby information from.
 
-### Example Response
+#### Example Response
 
 ```yaml
 {
@@ -43,15 +47,15 @@ The lobby name of the server to get lobby information from.
 }
 ```
 
-## POST /stop_server
+### POST /stop_server
 
-### Parameters
+#### Parameters
 
-#### server \*\*Required\*\*
+##### server \*\*Required\*\*
 
 The lobby name of the server to stop.
 
-### Example Response
+#### Example Response
 
 ```yaml
 {
@@ -59,3 +63,73 @@ The lobby name of the server to stop.
     "success": true
 }
 ```
+
+---
+
+## Auth API
+
+### GET /auth/profile
+
+#### Headers
+
+##### Authorization \*\*Required\*\*
+
+JWT Token used to authenticate and identify user.
+
+#### Example Response
+
+```yaml
+{
+    "name": "USERNAME",
+    "attributes": {
+        "sub": "USER-UNIQUE-ID",
+        "email_verified": "true",
+        "email": "EXAMPLE@EXAMPLE"
+    }
+}
+```
+
+### POST /auth/login
+
+#### Parameters
+
+##### username \*\*Required\*\*
+
+User's chosen username during registration.
+
+##### password \*\*Required\*\*
+
+User's chosen password during registration.
+
+#### Example Response
+
+```yaml
+{
+    "message": {
+        "AuthenticationResult": {
+            "AccessToken": "",
+            "ExpiresIn": 3600,
+            "TokenType": "Bearer",
+            "RefreshToken": "",
+            "IdToken": ""
+        }
+    },
+    "success": true
+}
+```
+
+### POST /auth/register
+
+#### Parameters
+
+##### username \*\*Required\*\*
+
+Username to associate with newly created account.
+
+##### password \*\*Required\*\*
+
+Password to associate with newly created account.
+
+##### email \*\*Required\*\*
+
+Email to associate with newly created account. This email will need to be confirmed.
