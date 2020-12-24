@@ -133,3 +133,7 @@ Password to associate with newly created account.
 ##### email \*\*Required\*\*
 
 Email to associate with newly created account. This email will need to be confirmed.
+
+### POST /auth/reset
+
+#### Parameters
