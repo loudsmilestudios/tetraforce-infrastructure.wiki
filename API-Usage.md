@@ -4,7 +4,7 @@ Production Endpoint: `api.tetraforce.io`
 
 ---
 
-## Server API
+## Match API
 
 ### POST /create_server
 
