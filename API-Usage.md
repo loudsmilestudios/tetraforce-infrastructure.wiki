@@ -1,6 +1,6 @@
 # TetraForce Rest API
 
-Production Endpoint: `api.tetraforce.io`
+Production Endpoint: `api.online.tetraforce.io`
 
 ---
 
